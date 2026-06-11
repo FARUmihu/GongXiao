@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "GongXiao",
-    "project_version":    "3414f09-dirty",
+    "project_version":    "2629493-dirty",
     "project_path":       "C:/Users/FMI/Desktop/Project/ESP/GongXiao",
     "idf_path":           "C:/esp/esp-idf/frameworks/esp-idf-v5.3.5",
     "build_dir":          "C:/Users/FMI/Desktop/Project/ESP/GongXiao/build",
