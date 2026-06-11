@@ -821,6 +821,13 @@ C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/wifi_provisioning/CMakeF
 C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/wifi_provisioning/CMakeFiles/install.dir
 C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/wifi_provisioning/CMakeFiles/install/local.dir
 C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/wifi_provisioning/CMakeFiles/install/strip.dir
+C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/device_protocol/CMakeFiles/__idf_device_protocol.dir
+C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/device_protocol/CMakeFiles/edit_cache.dir
+C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/device_protocol/CMakeFiles/rebuild_cache.dir
+C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/device_protocol/CMakeFiles/list_install_components.dir
+C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/device_protocol/CMakeFiles/install.dir
+C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/device_protocol/CMakeFiles/install/local.dir
+C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/device_protocol/CMakeFiles/install/strip.dir
 C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/chassis/CMakeFiles/__idf_chassis.dir
 C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/chassis/CMakeFiles/edit_cache.dir
 C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/chassis/CMakeFiles/rebuild_cache.dir
