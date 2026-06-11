@@ -1,0 +1,17 @@
+{
+  "idf.currentSetup": "C:/esp/esp-idf/frameworks/esp-idf-v5.3.5/",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "C:\\esp\\esp-idf\\tools\\esp-clang\\16.0.1-fe4f10a809\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\FMI\\Desktop\\Project\\ESP\\GongXiao\\build"
+  ],
+  "idf.portWin": "COM7",
+  "idf.flashType": "UART"
+}
