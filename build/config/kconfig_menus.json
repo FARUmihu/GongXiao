@@ -34932,6 +34932,129 @@
                     {
                         "children": [],
                         "depends_on": null,
+                        "help": "Device ID used in MQTT topics and ACK payloads.",
+                        "id": "SMARTCONE_DEVICE_ID",
+                        "name": "SMARTCONE_DEVICE_ID",
+                        "range": null,
+                        "title": "Smart cone device ID",
+                        "type": "string"
+                    },
+                    {
+                        "children": [],
+                        "depends_on": null,
+                        "help": "MQTT broker URI, for example mqtt://192.168.1.10:1883.",
+                        "id": "SMARTCONE_MQTT_BROKER_URI",
+                        "name": "SMARTCONE_MQTT_BROKER_URI",
+                        "range": null,
+                        "title": "MQTT broker URI",
+                        "type": "string"
+                    },
+                    {
+                        "children": [],
+                        "depends_on": null,
+                        "help": "Topic prefix used to build smartcone/cmd/{deviceId} and\nsmartcone/ack/{deviceId}.",
+                        "id": "SMARTCONE_MQTT_TOPIC_PREFIX",
+                        "name": "SMARTCONE_MQTT_TOPIC_PREFIX",
+                        "range": null,
+                        "title": "MQTT topic prefix",
+                        "type": "string"
+                    },
+                    {
+                        "children": [],
+                        "depends_on": null,
+                        "help": "Optional MQTT username. Leave empty when the broker does not need auth.",
+                        "id": "SMARTCONE_MQTT_USERNAME",
+                        "name": "SMARTCONE_MQTT_USERNAME",
+                        "range": null,
+                        "title": "MQTT username",
+                        "type": "string"
+                    },
+                    {
+                        "children": [],
+                        "depends_on": null,
+                        "help": "Optional MQTT password. Leave empty when the broker does not need auth.",
+                        "id": "SMARTCONE_MQTT_PASSWORD",
+                        "name": "SMARTCONE_MQTT_PASSWORD",
+                        "range": null,
+                        "title": "MQTT password",
+                        "type": "string"
+                    },
+                    {
+                        "children": [],
+                        "depends_on": null,
+                        "help": "QoS used for command subscription and ACK publish.",
+                        "id": "SMARTCONE_MQTT_QOS",
+                        "name": "SMARTCONE_MQTT_QOS",
+                        "range": [
+                            0,
+                            2
+                        ],
+                        "title": "MQTT QoS",
+                        "type": "int"
+                    },
+                    {
+                        "children": [],
+                        "depends_on": null,
+                        "help": "Maximum JSON command payload length in bytes.",
+                        "id": "SMARTCONE_MQTT_COMMAND_PAYLOAD_MAX_LEN",
+                        "name": "SMARTCONE_MQTT_COMMAND_PAYLOAD_MAX_LEN",
+                        "range": [
+                            128,
+                            4096
+                        ],
+                        "title": "Maximum MQTT command payload length",
+                        "type": "int"
+                    },
+                    {
+                        "children": [],
+                        "depends_on": null,
+                        "help": "ESP-IDF MQTT client input and output buffer size.",
+                        "id": "SMARTCONE_MQTT_BUFFER_SIZE",
+                        "name": "SMARTCONE_MQTT_BUFFER_SIZE",
+                        "range": [
+                            512,
+                            8192
+                        ],
+                        "title": "MQTT client buffer size",
+                        "type": "int"
+                    },
+                    {
+                        "children": [],
+                        "depends_on": null,
+                        "help": "MQTT keepalive interval.",
+                        "id": "SMARTCONE_MQTT_KEEPALIVE_SEC",
+                        "name": "SMARTCONE_MQTT_KEEPALIVE_SEC",
+                        "range": [
+                            10,
+                            3600
+                        ],
+                        "title": "MQTT keepalive in seconds",
+                        "type": "int"
+                    },
+                    {
+                        "children": [],
+                        "depends_on": null,
+                        "help": "MQTT reconnect timeout after disconnection.",
+                        "id": "SMARTCONE_MQTT_RECONNECT_TIMEOUT_MS",
+                        "name": "SMARTCONE_MQTT_RECONNECT_TIMEOUT_MS",
+                        "range": [
+                            1000,
+                            60000
+                        ],
+                        "title": "MQTT reconnect timeout in milliseconds",
+                        "type": "int"
+                    }
+                ],
+                "depends_on": null,
+                "id": "component-config-smart-cone-mqtt-configuration",
+                "title": "Smart Cone MQTT Configuration",
+                "type": "menu"
+            },
+            {
+                "children": [
+                    {
+                        "children": [],
+                        "depends_on": null,
                         "help": "SSID of the 2.4 GHz WiFi network used by the ESP32-S3.",
                         "id": "SMARTCONE_WIFI_SSID",
                         "name": "SMARTCONE_WIFI_SSID",

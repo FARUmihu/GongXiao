@@ -863,3 +863,10 @@ C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/motion_control/CMakeFile
 C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/motion_control/CMakeFiles/install.dir
 C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/motion_control/CMakeFiles/install/local.dir
 C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/motion_control/CMakeFiles/install/strip.dir
+C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/smartcone_mqtt/CMakeFiles/__idf_smartcone_mqtt.dir
+C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/smartcone_mqtt/CMakeFiles/edit_cache.dir
+C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/smartcone_mqtt/CMakeFiles/rebuild_cache.dir
+C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/smartcone_mqtt/CMakeFiles/list_install_components.dir
+C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/smartcone_mqtt/CMakeFiles/install.dir
+C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/smartcone_mqtt/CMakeFiles/install/local.dir
+C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/smartcone_mqtt/CMakeFiles/install/strip.dir

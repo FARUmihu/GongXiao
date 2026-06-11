@@ -572,3 +572,8 @@ if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   include("C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/motion_control/cmake_install.cmake")
 endif()
 
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/smartcone_mqtt/cmake_install.cmake")
+endif()
+

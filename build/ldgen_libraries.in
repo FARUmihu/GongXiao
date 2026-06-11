@@ -87,3 +87,4 @@ $<TARGET_FILE:__idf_chassis>
 $<TARGET_FILE:__idf_device_protocol>
 $<TARGET_FILE:__idf_motion_solver>
 $<TARGET_FILE:__idf_motion_control>
+$<TARGET_FILE:__idf_smartcone_mqtt>
