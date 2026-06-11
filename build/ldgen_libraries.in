@@ -82,4 +82,6 @@ $<TARGET_FILE:__idf_touch_element>
 $<TARGET_FILE:__idf_usb>
 $<TARGET_FILE:__idf_wifi_provisioning>
 $<TARGET_FILE:__idf_chassis>
+$<TARGET_FILE:__idf_motion_solver>
+$<TARGET_FILE:__idf_motion_control>
 $<TARGET_FILE:__idf_main>

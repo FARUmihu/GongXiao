@@ -549,6 +549,16 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
+  include("C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/motion_solver/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/motion_control/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
   include("C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/main/cmake_install.cmake")
 endif()
 
