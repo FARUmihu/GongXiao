@@ -544,12 +544,22 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/device_protocol/cmake_install.cmake")
+  include("C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/wifi_manager/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/main/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
   include("C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/chassis/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/device_protocol/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
@@ -560,10 +570,5 @@ endif()
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
   include("C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/motion_control/cmake_install.cmake")
-endif()
-
-if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  # Include the install script for the subdirectory.
-  include("C:/Users/FMI/Desktop/Project/ESP/GongXiao/build/esp-idf/main/cmake_install.cmake")
 endif()
 

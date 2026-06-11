@@ -34926,6 +34926,60 @@
                 "id": "component-config-wi-fi-provisioning-manager",
                 "title": "Wi-Fi Provisioning Manager",
                 "type": "menu"
+            },
+            {
+                "children": [
+                    {
+                        "children": [],
+                        "depends_on": null,
+                        "help": "SSID of the 2.4 GHz WiFi network used by the ESP32-S3.",
+                        "id": "SMARTCONE_WIFI_SSID",
+                        "name": "SMARTCONE_WIFI_SSID",
+                        "range": null,
+                        "title": "WiFi SSID",
+                        "type": "string"
+                    },
+                    {
+                        "children": [],
+                        "depends_on": null,
+                        "help": "Password of the WiFi network. Leave empty only for an open network.",
+                        "id": "SMARTCONE_WIFI_PASSWORD",
+                        "name": "SMARTCONE_WIFI_PASSWORD",
+                        "range": null,
+                        "title": "WiFi password",
+                        "type": "string"
+                    },
+                    {
+                        "children": [],
+                        "depends_on": null,
+                        "help": "Number of reconnect attempts after disconnection. Set to 0 to retry forever.",
+                        "id": "SMARTCONE_WIFI_MAX_RETRY",
+                        "name": "SMARTCONE_WIFI_MAX_RETRY",
+                        "range": [
+                            0,
+                            100
+                        ],
+                        "title": "Maximum WiFi reconnect attempts",
+                        "type": "int"
+                    },
+                    {
+                        "children": [],
+                        "depends_on": null,
+                        "help": "Time app_main waits for initial WiFi connection in the smoke test.",
+                        "id": "SMARTCONE_WIFI_CONNECT_TIMEOUT_MS",
+                        "name": "SMARTCONE_WIFI_CONNECT_TIMEOUT_MS",
+                        "range": [
+                            1000,
+                            60000
+                        ],
+                        "title": "WiFi connect timeout in milliseconds",
+                        "type": "int"
+                    }
+                ],
+                "depends_on": null,
+                "id": "component-config-smart-cone-wifi-configuration",
+                "title": "Smart Cone WiFi Configuration",
+                "type": "menu"
             }
         ],
         "depends_on": null,

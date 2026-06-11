@@ -1,0 +1,29 @@
+menu "Smart Cone WiFi Configuration"
+
+    config SMARTCONE_WIFI_SSID
+        string "WiFi SSID"
+        default ""
+        help
+            SSID of the 2.4 GHz WiFi network used by the ESP32-S3.
+
+    config SMARTCONE_WIFI_PASSWORD
+        string "WiFi password"
+        default ""
+        help
+            Password of the WiFi network. Leave empty only for an open network.
+
+    config SMARTCONE_WIFI_MAX_RETRY
+        int "Maximum WiFi reconnect attempts"
+        range 0 100
+        default 10
+        help
+            Number of reconnect attempts after disconnection. Set to 0 to retry forever.
+
+    config SMARTCONE_WIFI_CONNECT_TIMEOUT_MS
+        int "WiFi connect timeout in milliseconds"
+        range 1000 60000
+        default 10000
+        help
+            Time app_main waits for initial WiFi connection in the smoke test.
+
+endmenu
